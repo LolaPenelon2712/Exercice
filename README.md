@@ -1,16 +1,8 @@
-<Les textes d’aide sont écrits entre chevrons et sont destinés à être supprimés avant toute sauvegarde>
-
-<Un README : Pourquoi ?
-
-***La documentation d’un jeu de données doit être suffisante pour permettre à n’importe quel réutilisateur de comprendre et d’évaluer sa qualité. Le README fournit des informations complémentaires et accessibles lorsqu’elles ne sont pas déjà mises à disposition dans les métadonnées du jeu de données, dans les métadonnées des fichiers, et/ou dans des fichiers associés, ou des fichiers accessibles à long terme sur des services d’hébergement (entrepôt de fichiers ou publication). Dans ce dernier cas, nous vous prions d’inclure les URLs des documents en question ou leurs références***>
-
-<Privilégier les formats text document (.txt), ou markdown (.md)>
-
 Modèle de Fichier RDG README --- Général --- Version: 0.1 (2022-11-22) 
 
-Ce fichier README a été généré le [YYYY-MM-DD] par [NAME].
+Ce fichier README a été généré le [2026-12-15] par [Lola Penelon].
 
-Dernière mise-à-jour le : [YYYY-MM-DD].
+Dernière mise-à-jour le : [2026-12-15].
 
 # INFORMATIONS GENERALES
 
@@ -19,10 +11,6 @@ Dernière mise-à-jour le : [YYYY-MM-DD].
 ## DOI:
  
 ## Adresse de contact :
- 
-<Ci-après suit une liste d’éléments suggérés pour vous aider à enrichir, si nécessaire, votre documentation. La pertinence de certains dépend de la discipline du jeu de données ou du contexte de production>
-
-<***Supprimer toute section non-applicable***>
 
 # INFORMATIONS METHODOLOGIQUES
 
